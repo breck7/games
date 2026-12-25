@@ -82,13 +82,13 @@
   </g>
 
   <!-- eyebrow -->
-  <rect x="310" y="158" width="580" height="42" rx="21" fill="#06291c" stroke="#f5c451" stroke-width="2" opacity="0.96"/>
-  <text x="600" y="186" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3" fill="#f5c451">100% FREE · OPEN SOURCE · PLAIN TEXT</text>
+  <rect x="290" y="158" width="620" height="42" rx="21" fill="#06291c" stroke="#f5c451" stroke-width="2" opacity="0.96"/>
+  <text x="600" y="186" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3" fill="#f5c451">100% FREE · OPEN SOURCE · CUSTOMIZABLE</text>
 
   <!-- title -->
-  <text x="600" y="300" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="104" font-weight="700" fill="#f5c451" style="paint-order:stroke;stroke:#03110b;stroke-width:8px;stroke-linejoin:round">Christmas Games</text>
+  <text x="600" y="306" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="126" font-weight="700" style="paint-order:stroke;stroke:#03110b;stroke-width:8px;stroke-linejoin:round"><tspan fill="#f5c451">Games</tspan><tspan fill="#fff7e6">.breck</tspan></text>
 
-  <text x="600" y="356" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="29" fill="#fff7e6" opacity="0.95">Familiar party games for your family &amp; friends this holiday</text>
+  <text x="600" y="360" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#fff7e6" opacity="0.95">Open source, customizable versions of familiar family friendly games.</text>
 
   <!-- game chips -->
   <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#fff7e6" text-anchor="middle">
