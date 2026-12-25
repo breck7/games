@@ -11,6 +11,7 @@ favicon favicon.svg
 editUrl https://github.com/breck7/games/blob/main/feud.scroll
 twitter @breckyunits
 metaTags
+twitterPlayerMetaTags
 buildHtml
 
 familyFeud.parsers

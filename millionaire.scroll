@@ -10,6 +10,7 @@ favicon favicon.svg
 editUrl https://github.com/breck7/games/blob/main/millionaire.scroll
 twitter @breckyunits
 metaTags
+twitterPlayerMetaTags
 buildHtml
 
 millionaire.parsers
