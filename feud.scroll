@@ -1,0 +1,21 @@
+// Christmas Family Feud — 100% free, open source, plain-text survey questions.
+// Survey pack from go.breck.lol/feudXmas.scroll, plus the opener from go.breck.lol/xmas.html.
+// Edit feudXmas.scroll, then run `scroll build`.
+
+permalink feud.html
+title Christmas Family Feud
+description Survey says! Play 267 Christmas and holiday survey questions with two teams, strikes, and sounds. 100% free and open source.
+baseUrl https://games.breck.lol/
+openGraphImage og.png
+favicon favicon.svg
+editUrl https://github.com/breck7/games.breck.lol/blob/main/feud.scroll
+twitter @breckyunits
+metaTags
+buildHtml
+
+familyFeud.parsers
+xmasTheme.scroll
+
+familyFeud
+teams Santa, Grinch
+feudXmas.scroll

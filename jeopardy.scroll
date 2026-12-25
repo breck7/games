@@ -1,0 +1,90 @@
+// Christmas Jeopardy — 100% free, open source, plain-text clues.
+// Edit the categories, clues and responses below, then run `scroll build`.
+
+permalink jeopardy.html
+title Christmas Jeopardy
+description A Christmas Jeopardy board with 30 holiday clues, sounds, and a 3-player scoreboard. 100% free and open source.
+baseUrl https://games.breck.lol/
+openGraphImage og.png
+favicon favicon.svg
+editUrl https://github.com/breck7/games.breck.lol/blob/main/jeopardy.scroll
+twitter @breckyunits
+metaTags
+buildHtml
+
+jeopardy.parsers
+xmasTheme.scroll
+
+jeopardy
+
+# Christmas Movies
+A: This 2003 comedy stars Will Ferrell as a human raised at the North Pole as one of Santa's elves.
+Q: What is Elf?
+A: In this 1990 film, Kevin McCallister defends his house from two burglars while his family is away for Christmas.
+Q: What is Home Alone?
+A: This 1946 Frank Capra film stars James Stewart as George Bailey.
+Q: What is It's a Wonderful Life?
+A: In this 2004 animated film, a magical train carries a doubting boy to the North Pole.
+Q: What is The Polar Express?
+A: This 1988 action film starring Bruce Willis is often debated as a Christmas movie.
+Q: What is Die Hard?
+
+# Holiday Songs
+A: This song begins "Dashing through the snow, in a one-horse open sleigh."
+Q: What is Jingle Bells?
+A: This Irving Berlin song, made famous by Bing Crosby, is the best-selling single of all time.
+Q: What is White Christmas?
+A: This carol says "All is calm, all is bright."
+Q: What is Silent Night?
+A: This 1964 Rankin/Bass special features a red-nosed outcast reindeer.
+Q: What is Rudolph the Red-Nosed Reindeer?
+A: In "The Twelve Days of Christmas," this many lords are a-leaping.
+Q: What is ten?
+
+# Christmas Food
+A: These spiced cookies are often shaped like little people and decorated with icing.
+Q: What are gingerbread cookies?
+A: This striped red-and-white candy has a hook at the top.
+Q: What is a candy cane?
+A: This warm drink is made with milk or cream, sugar, and chocolate.
+Q: What is hot chocolate?
+A: This traditional Christmas dinner bird is usually roasted and stuffed.
+Q: What is turkey?
+A: This dark holiday pudding is often served with brandy sauce.
+Q: What is Christmas pudding?
+
+# Santa & Friends
+A: Santa travels in this vehicle pulled by reindeer.
+Q: What is a sleigh?
+A: These tiny toymakers live and work at the North Pole with Santa.
+Q: What are elves?
+A: This red-nosed reindeer leads Santa's sleigh on foggy Christmas Eve.
+Q: Who is Rudolph?
+A: This fourth-century bishop, celebrated on December 6, inspired the legend of Santa Claus.
+Q: Who is St. Nicholas?
+A: This 1823 poem, also known as "Twas the Night Before Christmas," names eight of Santa's reindeer.
+Q: What is A Visit from St. Nicholas?
+
+# Winter
+A: This white precipitation falls from clouds in cold weather.
+Q: What is snow?
+A: This is the shortest day of the year in the Northern Hemisphere, around December 21.
+Q: What is the winter solstice?
+A: These frozen spikes of ice hang from roofs and eaves in winter.
+Q: What are icicles?
+A: This Arctic point is home to Santa's workshop and Earth's magnetic pole.
+Q: What is the North Pole?
+A: This phenomenon paints the northern sky with curtains of red and green light.
+Q: What is the aurora borealis?
+
+# Holiday Traditions
+A: People hang this circular evergreen decoration on their front doors.
+Q: What is a wreath?
+A: This plant with red berries is hung above doorways, and tradition says you should kiss beneath it.
+Q: What is mistletoe?
+A: Children hang these by the fireplace to be filled with gifts.
+Q: What are stockings?
+A: This countdown calendar has little doors with prizes or chocolates behind each one.
+Q: What is an Advent calendar?
+A: In Mexico, these nine-night processions reenact Mary and Joseph's search for shelter.
+Q: What are Las Posadas?

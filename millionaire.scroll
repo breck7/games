@@ -1,0 +1,108 @@
+// Christmas Millionaire — 100% free, open source, plain-text questions.
+// Edit the questions and options below (mark the right answer with *), then run `scroll build`.
+
+permalink millionaire.html
+title Christmas Millionaire
+description Climb a 15-question Christmas trivia ladder with three lifelines and sounds. 100% free and open source.
+baseUrl https://games.breck.lol/
+openGraphImage og.png
+favicon favicon.svg
+editUrl https://github.com/breck7/games.breck.lol/blob/main/millionaire.scroll
+twitter @breckyunits
+metaTags
+buildHtml
+
+millionaire.parsers
+xmasTheme.scroll
+
+millionaire
+
+# Which month is Christmas celebrated in?
+December *
+November
+January
+October
+
+# What color is Santa Claus's suit?
+Green
+Blue
+Red *
+Purple
+
+# What is the name of Santa's red-nosed reindeer?
+Dasher
+Rudolph *
+Comet
+Blitzen
+
+# What baked treat is traditionally left out for Santa?
+Cookies *
+Salad
+Toast
+Pickles
+
+# What are Santa's helpers called?
+Elves *
+Goblins
+Giants
+Wizards
+
+# Which plant is traditionally hung for kissing during the holidays?
+Mistletoe *
+Cactus
+Sunflower
+Bamboo
+
+# What is Frosty the Snowman's nose made of?
+A carrot
+A button *
+A cherry
+A marble
+
+# Who wrote the 1843 novella "A Christmas Carol"?
+Mark Twain
+Jane Austen
+Charles Dickens *
+Edgar Allan Poe
+
+# Which country is credited with the modern Christmas tree tradition?
+Germany *
+Brazil
+Egypt
+Japan
+
+# In "The Twelve Days of Christmas," what is given on the first day?
+Two turtle doves
+Three French hens
+Five gold rings
+A partridge in a pear tree *
+
+# In "A Christmas Carol," which miser is visited by three ghosts?
+Bob Cratchit
+Tiny Tim
+Ebenezer Scrooge *
+Jacob Marley
+
+# How many nights does the Jewish festival of Hanukkah last?
+Five
+Eight *
+Ten
+Twelve
+
+# Which Christmas carol features the refrain "pa-rum-pum-pum-pum"?
+Silent Night
+Jingle Bells
+The Little Drummer Boy *
+Deck the Halls
+
+# Which country often celebrates Christmas with a summer barbecue and beach weather?
+Canada
+Norway
+Iceland
+Australia *
+
+# Which ancient Roman festival in late December is often linked to Christmas traditions?
+Lupercalia
+Saturnalia *
+Equirria
+Quinquatria

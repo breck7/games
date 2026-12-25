@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b5a3b"/>
+      <stop offset="0.5" stop-color="#0c3222"/>
+      <stop offset="1" stop-color="#03110b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="0%" r="70%">
+      <stop offset="0" stop-color="#2f8a5c" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#2f8a5c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="redBall" cx="35%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#ef535b"/>
+      <stop offset="0.55" stop-color="#b3202b"/>
+      <stop offset="1" stop-color="#6d0f17"/>
+    </radialGradient>
+    <radialGradient id="greenBall" cx="35%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#3fa872"/>
+      <stop offset="0.55" stop-color="#16603e"/>
+      <stop offset="1" stop-color="#07301f"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe49a"/>
+      <stop offset="0.55" stop-color="#f5c451"/>
+      <stop offset="1" stop-color="#c9922a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <!-- snow -->
+  <g fill="#ffffff">
+    <circle cx="62" cy="68" r="4" opacity="0.85"/>
+    <circle cx="146" cy="42" r="3" opacity="0.65"/>
+    <circle cx="228" cy="112" r="4" opacity="0.55"/>
+    <circle cx="330" cy="54" r="3" opacity="0.8"/>
+    <circle cx="424" cy="118" r="4" opacity="0.5"/>
+    <circle cx="520" cy="36" r="3" opacity="0.7"/>
+    <circle cx="690" cy="66" r="4" opacity="0.75"/>
+    <circle cx="782" cy="28" r="3" opacity="0.6"/>
+    <circle cx="872" cy="104" r="4" opacity="0.65"/>
+    <circle cx="968" cy="46" r="3" opacity="0.8"/>
+    <circle cx="1062" cy="96" r="4" opacity="0.55"/>
+    <circle cx="1142" cy="58" r="3" opacity="0.7"/>
+    <circle cx="92" cy="566" r="4" opacity="0.6"/>
+    <circle cx="188" cy="600" r="3" opacity="0.7"/>
+    <circle cx="318" cy="586" r="4" opacity="0.55"/>
+    <circle cx="462" cy="608" r="3" opacity="0.65"/>
+    <circle cx="724" cy="602" r="4" opacity="0.6"/>
+    <circle cx="858" cy="578" r="3" opacity="0.75"/>
+    <circle cx="1004" cy="602" r="4" opacity="0.55"/>
+    <circle cx="1128" cy="574" r="3" opacity="0.7"/>
+    <circle cx="110" cy="310" r="3" opacity="0.45"/>
+    <circle cx="1096" cy="322" r="3" opacity="0.5"/>
+  </g>
+
+  <!-- ornaments on the edges -->
+  <g opacity="0.95">
+    <path d="M74 0v66" stroke="#f5c451" stroke-width="3" opacity="0.75"/>
+    <rect x="59" y="64" width="30" height="14" rx="4" fill="url(#gold)"/>
+    <circle cx="74" cy="148" r="68" fill="url(#redBall)" stroke="url(#gold)" stroke-width="4"/>
+    <path d="M44 118c10-22 32-34 56-34" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity="0.3"/>
+
+    <path d="M1128 0v46" stroke="#f5c451" stroke-width="3" opacity="0.75"/>
+    <rect x="1114" y="44" width="28" height="13" rx="4" fill="url(#gold)"/>
+    <circle cx="1128" cy="118" r="50" fill="url(#greenBall)" stroke="url(#gold)" stroke-width="4"/>
+    <path d="M1106 96c7-16 23-25 40-25" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity="0.28"/>
+  </g>
+
+  <!-- gold frame -->
+  <rect x="20" y="20" width="1160" height="590" rx="30" fill="none" stroke="#f5c451" stroke-width="3" opacity="0.55"/>
+  <rect x="30" y="30" width="1140" height="570" rx="22" fill="none" stroke="#f5c451" stroke-width="1" opacity="0.25"/>
+
+  <!-- mark -->
+  <g transform="translate(552 42)">
+    <rect x="2" y="2" width="92" height="92" rx="22" fill="#0b2f20" stroke="#f5c451" stroke-width="4"/>
+    <rect x="27" y="24" width="18" height="9" rx="3" fill="#f5c451"/>
+    <circle cx="48" cy="60" r="25" fill="url(#redBall)" stroke="#f5c451" stroke-width="2.5"/>
+    <path d="M32 50c4-8 12-13 21-13" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" opacity="0.35"/>
+    <path d="M42 49v23l18-11.5z" fill="#fff7e6"/>
+  </g>
+
+  <!-- eyebrow -->
+  <rect x="310" y="158" width="580" height="42" rx="21" fill="#06291c" stroke="#f5c451" stroke-width="2" opacity="0.96"/>
+  <text x="600" y="186" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3" fill="#f5c451">100% FREE · OPEN SOURCE · PLAIN TEXT</text>
+
+  <!-- title -->
+  <text x="600" y="300" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="104" font-weight="700" fill="#f5c451" style="paint-order:stroke;stroke:#03110b;stroke-width:8px;stroke-linejoin:round">Christmas Games</text>
+
+  <text x="600" y="356" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="29" fill="#fff7e6" opacity="0.95">Familiar party games for your family &amp; friends this holiday</text>
+
+  <!-- game chips -->
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#fff7e6" text-anchor="middle">
+    <rect x="190" y="398" width="214" height="52" rx="26" fill="#0e5a39" stroke="#f5c451" stroke-width="2.5"/>
+    <text x="297" y="432">Wheel of Fortune</text>
+    <rect x="418" y="398" width="142" height="52" rx="26" fill="#9e1b25" stroke="#f5c451" stroke-width="2.5"/>
+    <text x="489" y="432">Jeopardy</text>
+    <rect x="574" y="398" width="172" height="52" rx="26" fill="#7a5212" stroke="#f5c451" stroke-width="2.5"/>
+    <text x="660" y="432">Millionaire</text>
+    <rect x="760" y="398" width="176" height="52" rx="26" fill="#0e5a39" stroke="#f5c451" stroke-width="2.5"/>
+    <text x="848" y="432">Family Feud</text>
+  </g>
+
+  <!-- footer -->
+  <text x="600" y="546" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="29" fill="#fff7e6" opacity="0.92">Play free at <tspan font-weight="800" fill="#f5c451">games.breck.lol</tspan></text>
+  <g fill="#f5c451" opacity="0.9">
+    <path d="M368 536l6 6-6 6-6-6z"/>
+    <path d="M832 536l6 6-6 6-6-6z"/>
+  </g>
+</svg>

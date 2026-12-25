@@ -1,0 +1,82 @@
+// Christmas Wheel of Fortune — 100% free, open source, plain-text puzzles.
+// Edit the categories and puzzles below, then run `scroll build`.
+
+permalink wheel.html
+title Christmas Wheel of Fortune
+description Spin the wheel, call letters, and solve 46 Christmas puzzles with family and friends. 100% free and open source.
+baseUrl https://games.breck.lol/
+openGraphImage og.png
+favicon favicon.svg
+editUrl https://github.com/breck7/games.breck.lol/blob/main/wheel.scroll
+twitter @breckyunits
+metaTags
+buildHtml
+
+wheelOfFortune.parsers
+xmasTheme.scroll
+
+wheelOfFortune
+
+# Christmas Movies
+A Christmas Story
+Home Alone
+It's a Wonderful Life
+Miracle on 34th Street
+How the Grinch Stole Christmas
+
+# Holiday Songs
+Jingle Bell Rock
+White Christmas
+Rudolph the Red-Nosed Reindeer
+Frosty the Snowman
+Silent Night
+Deck the Halls
+
+# Holiday Food & Drink
+Gingerbread Cookies
+Candy Cane Hot Chocolate
+Hot Cocoa
+Sugar Cookies
+Christmas Pudding
+Roast Turkey
+
+# Christmas Things
+Stocking Stuffer
+Snow Globe
+Advent Calendar
+Gingerbread House
+Christmas Wreath
+Twinkling Lights
+
+# Christmas Places
+North Pole
+Santa's Workshop
+Rockefeller Center
+Candy Cane Lane
+
+# Christmas Traditions
+Kissing Under the Mistletoe
+Leaving Cookies for Santa
+Hanging the Stockings
+Opening Presents
+Building a Snowman
+
+# Before & After
+Jingle All the Way Home
+Christmas Carol of the Bells
+Rudolph the Red-Nosed Reindeer Games
+
+# Phrase
+Tis the Season to Be Jolly
+Home for the Holidays
+Season's Greetings
+Naughty or Nice
+Merry and Bright
+Peace on Earth
+
+# What Are You Doing?
+Wrapping Christmas Gifts
+Sipping Eggnog by the Fire
+Watching Holiday Classics
+Drinking Hot Cocoa
+Decorating the Tree

@@ -1,0 +1,184 @@
+// Shared Christmas skin for the four games in this folder.
+// Imported before each microlang parser, so overrides use !important to beat the parser CSS.
+
+importOnly
+
+html
+ <style>
+ :root {
+   --xmas-green: #0e5a39;
+   --xmas-deep: #06291c;
+   --xmas-red: #9e1b25;
+   --xmas-red-dark: #5d0f15;
+   --xmas-gold: #f5c451;
+   --xmas-cream: #fff7e6;
+ }
+ body {
+   background: radial-gradient(ellipse at 50% 0%, #1d5c3b 0%, #0c3222 45%, #03110b 100%) !important;
+   color: var(--xmas-cream) !important;
+ }
+ body::before {
+   content: "";
+   position: fixed;
+   inset: 0;
+   pointer-events: none;
+   z-index: 0;
+   opacity: 0.75;
+   background-image:
+     radial-gradient(circle, rgba(255,255,255,0.95) 1.6px, transparent 2px),
+     radial-gradient(circle, rgba(255,255,255,0.7) 1.2px, transparent 1.8px),
+     radial-gradient(circle, rgba(255,255,255,0.5) 1px, transparent 1.5px);
+   background-size: 190px 190px, 260px 260px, 330px 330px;
+   background-position: 20px 30px, 110px 90px, 200px 10px;
+   animation: xmasSnow 24s linear infinite;
+ }
+ @keyframes xmasSnow {
+   from { background-position: 20px 30px, 110px 90px, 200px 10px; }
+   to { background-position: 20px 220px, 110px 350px, 200px 340px; }
+ }
+ @media (prefers-reduced-motion: reduce) {
+   body::before { animation: none; }
+ }
+ .wof, .jeopardy-board, .wwtbam, .feud {
+   position: relative;
+   z-index: 1;
+ }
+ 
+ /* Wheel of Fortune */
+ .wof-category {
+   background: var(--xmas-red) !important;
+   border-color: var(--xmas-gold) !important;
+   color: var(--xmas-cream) !important;
+   box-shadow: 0 2px 0 var(--xmas-red-dark) !important;
+ }
+ .wof-status { color: #ffe3a3 !important; }
+ .wof-letter {
+   background: var(--xmas-deep) !important;
+   border-color: var(--xmas-gold) !important;
+   color: var(--xmas-cream) !important;
+ }
+ .wof-letter.vowel { background: var(--xmas-red) !important; }
+ .wof-letter:hover:not(:disabled) { background: var(--xmas-gold) !important; color: var(--xmas-deep) !important; }
+ .wof-btn {
+   background: var(--xmas-red) !important;
+   border-color: var(--xmas-gold) !important;
+   color: var(--xmas-cream) !important;
+ }
+ .wof-btn:hover:not(:disabled) { background: var(--xmas-gold) !important; color: var(--xmas-red-dark) !important; }
+ .wof-players { background: rgba(3,15,10,0.78) !important; }
+ .wof-player[data-player="2"] { background: var(--xmas-green) !important; color: var(--xmas-cream) !important; }
+ .wof-modal { background: rgba(3,15,10,0.93) !important; }
+ .wof-modal-box { background: var(--xmas-green) !important; border-color: var(--xmas-gold) !important; color: var(--xmas-cream) !important; }
+ .wof-sound { background: var(--xmas-green) !important; color: var(--xmas-gold) !important; border-color: var(--xmas-gold) !important; }
+ 
+ /* Jeopardy */
+ .jeopardy-board { background: transparent !important; }
+ .jeopardy-category {
+   background: var(--xmas-red) !important;
+   color: var(--xmas-cream) !important;
+   border: 1px solid var(--xmas-gold) !important;
+   border-radius: 4px !important;
+ }
+ .jeopardy-tile {
+   background: var(--xmas-green) !important;
+   color: var(--xmas-gold) !important;
+   border: 1px solid #c9922a !important;
+   border-radius: 4px !important;
+ }
+ .jeopardy-tile:hover { filter: brightness(1.15) !important; }
+ .jeopardy-tile.answered { background: var(--xmas-deep) !important; border-color: #0b3a28 !important; }
+ .jeopardy-modal { background: rgba(3,15,10,0.95) !important; }
+ .jeopardy-modal-content { color: var(--xmas-cream) !important; text-shadow: 0 2px 0 #000 !important; }
+ .jeopardy-dd { color: var(--xmas-gold) !important; }
+ .jeopardy-score-player { background: var(--xmas-red) !important; border-color: var(--xmas-gold) !important; }
+ .jeopardy-score-player .jsb-name { color: var(--xmas-cream) !important; }
+ .jeopardy-score-player button { background: var(--xmas-green) !important; color: var(--xmas-gold) !important; border-color: var(--xmas-gold) !important; }
+ .jeopardy-score-player button:hover { background: var(--xmas-gold) !important; color: var(--xmas-green) !important; }
+ .jeopardy-scores { background: rgba(3,15,10,0.88) !important; }
+ .jeopardy-player { background: var(--xmas-red) !important; color: var(--xmas-gold) !important; border-color: var(--xmas-gold) !important; }
+ .jeopardy-player[data-player="1"] { background: var(--xmas-green) !important; }
+ .jeopardy-player[data-player="2"] { background: #7a5212 !important; }
+ .jeopardy-player.turn { border-color: var(--xmas-gold) !important; box-shadow: 0 0 16px rgba(245,196,81,0.8) !important; }
+ .jeopardy-player-name { color: var(--xmas-cream) !important; }
+ .jeopardy-player-score { color: var(--xmas-gold) !important; }
+ .jeopardy-player-turn { color: var(--xmas-gold) !important; }
+ .jeopardy-sound { background: var(--xmas-green) !important; color: var(--xmas-gold) !important; border-color: var(--xmas-gold) !important; }
+ 
+ /* Millionaire */
+ .wwtbam-logo {
+   background: radial-gradient(circle at 50% 40%, #a51f2a 0%, #5d0d14 55%, #2a0508 72%, #c9a227 73%, #fff2b0 75%, #8a6a12 78%, transparent 79%) !important;
+   text-shadow: 0 0 12px #ffd84a !important;
+ }
+ .wwtbam-lifeline {
+   border-color: var(--xmas-gold) !important;
+   background: radial-gradient(circle at 50% 35%, #c0392b, #6e1419) !important;
+   color: var(--xmas-cream) !important;
+   box-shadow: 0 0 14px rgba(245,196,81,0.35) !important;
+ }
+ .wwtbam-lifeline:hover:not(:disabled) { border-color: var(--xmas-gold) !important; filter: brightness(1.15) !important; }
+ .wwtbam-q {
+   background: linear-gradient(#9e1b25, #4a0d13 55%, #9e1b25) !important;
+   border-color: var(--xmas-gold) !important;
+   color: var(--xmas-cream) !important;
+ }
+ .wwtbam-a {
+   background: linear-gradient(#0e5a39, #052a1a 55%, #0e5a39) !important;
+   border-color: var(--xmas-gold) !important;
+   color: var(--xmas-cream) !important;
+ }
+ .wwtbam-a .k { color: var(--xmas-gold) !important; }
+ .wwtbam-a:hover { filter: brightness(1.25) !important; }
+ .wwtbam-a.selected { background: linear-gradient(#f5c451, #c8890b 55%, #f5c451) !important; color: #1a0d00 !important; }
+ .wwtbam-a.selected .k { color: #fff !important; }
+ .wwtbam-a.right { background: linear-gradient(#56e06f, #128a2c 55%, #56e06f) !important; color: #03210b !important; }
+ .wwtbam-a.right .k { color: #fff !important; }
+ .wwtbam-a.wrong { background: linear-gradient(#ff5c5c, #a00000 55%, #ff5c5c) !important; color: #fff !important; }
+ .wwtbam-a.wrong .k { color: #fff !important; }
+ .wwtbam-btn {
+   background: var(--xmas-green) !important;
+   color: var(--xmas-gold) !important;
+   border-color: var(--xmas-gold) !important;
+ }
+ .wwtbam-btn:hover { background: var(--xmas-gold) !important; color: var(--xmas-deep) !important; }
+ .wwtbam-ladder { background: linear-gradient(#0b2e1f, #06180f) !important; border-color: var(--xmas-gold) !important; }
+ .wwtbam-ladder li { color: var(--xmas-gold) !important; }
+ .wwtbam-ladder li .n { color: var(--xmas-gold) !important; }
+ .wwtbam-ladder li.safe { color: var(--xmas-cream) !important; }
+ .wwtbam-ladder li.current { background: var(--xmas-gold) !important; color: var(--xmas-deep) !important; }
+ .wwtbam-ladder li.current .n { color: var(--xmas-deep) !important; }
+ .wwtbam-overlay { background: rgba(3,15,10,0.92) !important; }
+ .wwtbam-panel { background: linear-gradient(#134a33, #062216) !important; border-color: var(--xmas-gold) !important; }
+ .wwtbam-bars { border-bottom-color: var(--xmas-gold) !important; }
+ .wwtbam-sound { background: var(--xmas-green) !important; color: var(--xmas-gold) !important; border-color: var(--xmas-gold) !important; }
+ 
+ /* Family Feud */
+ .feud-round { color: var(--xmas-gold) !important; }
+ .feud-question { color: var(--xmas-cream) !important; }
+ @media (min-width: 561px) and (min-height: 561px) {
+   .feud { padding-bottom: 110px !important; }
+   .feud-question { margin: 6px auto 24px !important; }
+   .feud-strikes { margin-top: 8px !important; }
+ }
+ .feud-frame { background: linear-gradient(#f5c451, #b9790d) !important; box-shadow: 0 0 50px rgba(245,196,81,0.35) !important; }
+ .feud-bank { background: var(--xmas-red) !important; border-color: var(--xmas-gold) !important; color: var(--xmas-cream) !important; }
+ .feud-board { background: var(--xmas-deep) !important; }
+ .feud-face { border-color: var(--xmas-gold) !important; }
+ .feud-front { background: linear-gradient(#b02630, #6d0f17) !important; }
+ .feud-slot.empty .feud-front { background: #0a2e20 !important; border-color: #1f5a3f !important; }
+ .feud-num { background: radial-gradient(circle at 40% 35%, #e04a4f, #7c1118) !important; border-color: var(--xmas-cream) !important; color: var(--xmas-cream) !important; }
+ .feud-back { background: linear-gradient(#0f6b45, #073a25) !important; }
+ .feud-answer { color: var(--xmas-cream) !important; }
+ .feud-points { background: #06291c !important; border-left-color: var(--xmas-gold) !important; color: var(--xmas-gold) !important; }
+ .feud-btn { background: var(--xmas-green) !important; border-color: var(--xmas-gold) !important; color: var(--xmas-cream) !important; }
+ .feud-btn:hover:not(:disabled) { background: var(--xmas-gold) !important; color: var(--xmas-deep) !important; }
+ .feud-btn.strike { background: #b30000 !important; border-color: #ff6b6b !important; color: #fff !important; }
+ .feud-teams { background: rgba(3,15,10,0.78) !important; }
+ .feud-team { background: var(--xmas-red) !important; border-color: var(--xmas-gold) !important; }
+ .feud-team[data-team="1"] { background: var(--xmas-green) !important; }
+ .feud-team-name { color: var(--xmas-cream) !important; }
+ .feud-team-score { color: var(--xmas-gold) !important; }
+ .feud-banner { background: rgba(3,15,10,0.9) !important; color: var(--xmas-gold) !important; }
+ .feud-sound { background: var(--xmas-green) !important; color: var(--xmas-gold) !important; border-color: var(--xmas-gold) !important; }
+ .feud-guess { background: rgba(3,15,10,0.85) !important; }
+ .feud-guess-box { background: var(--xmas-green) !important; border-color: var(--xmas-gold) !important; color: var(--xmas-cream) !important; }
+ </style>

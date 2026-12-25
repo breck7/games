@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f6b45"/>
+      <stop offset="1" stop-color="#072a1c"/>
+    </linearGradient>
+    <radialGradient id="ball" cx="35%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#ef535b"/>
+      <stop offset="0.55" stop-color="#b3202b"/>
+      <stop offset="1" stop-color="#6d0f17"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)" stroke="#f5c451" stroke-width="2.5"/>
+  <g fill="#fff" opacity="0.85">
+    <circle cx="10" cy="13" r="1.2"/>
+    <circle cx="53" cy="11" r="1.4"/>
+    <circle cx="55" cy="49" r="1.2"/>
+    <circle cx="9" cy="50" r="1.3"/>
+  </g>
+  <path d="M32 10c-2.6 0-4.6 1.8-4.6 4.2" fill="none" stroke="#f5c451" stroke-width="2" stroke-linecap="round"/>
+  <rect x="26" y="15" width="12" height="6" rx="2" fill="#f5c451"/>
+  <circle cx="32" cy="37" r="17" fill="url(#ball)" stroke="#f5c451" stroke-width="1.5"/>
+  <path d="M21 30c2.5-5.5 8-8.5 13.5-8.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" opacity="0.35"/>
+  <path d="M28 29.5v15l12-7.5z" fill="#fff7e6"/>
+</svg>
