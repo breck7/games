@@ -8,7 +8,7 @@ description Survey says! Play 267 Christmas and holiday survey questions with tw
 baseUrl https://games.breck.lol/
 openGraphImage og.png
 favicon favicon.svg
-editUrl https://github.com/breck7/games.breck.lol/blob/main/feud.scroll
+editUrl https://github.com/breck7/games/blob/main/feud.scroll
 twitter @breckyunits
 metaTags
 buildHtml

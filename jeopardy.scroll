@@ -7,7 +7,7 @@ description A Christmas Jeopardy board with 30 holiday clues, sounds, and a 3-pl
 baseUrl https://games.breck.lol/
 openGraphImage og.png
 favicon favicon.svg
-editUrl https://github.com/breck7/games.breck.lol/blob/main/jeopardy.scroll
+editUrl https://github.com/breck7/games/blob/main/jeopardy.scroll
 twitter @breckyunits
 metaTags
 buildHtml

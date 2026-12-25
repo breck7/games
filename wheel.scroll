@@ -7,7 +7,7 @@ description Spin the wheel, call letters, and solve 46 Christmas puzzles with fa
 baseUrl https://games.breck.lol/
 openGraphImage og.png
 favicon favicon.svg
-editUrl https://github.com/breck7/games.breck.lol/blob/main/wheel.scroll
+editUrl https://github.com/breck7/games/blob/main/wheel.scroll
 twitter @breckyunits
 metaTags
 buildHtml

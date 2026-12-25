@@ -7,7 +7,7 @@ description Climb a 15-question Christmas trivia ladder with three lifelines and
 baseUrl https://games.breck.lol/
 openGraphImage og.png
 favicon favicon.svg
-editUrl https://github.com/breck7/games.breck.lol/blob/main/millionaire.scroll
+editUrl https://github.com/breck7/games/blob/main/millionaire.scroll
 twitter @breckyunits
 metaTags
 buildHtml
